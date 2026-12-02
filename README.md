@@ -1,5 +1,5 @@
-[README.md](https://github.com/user-attachments/files/35749136/README.md)
-# off-the-shelf# OFF THE SHELF. — Issue 001
+[README.md](https://github.com/user-attachments/files/35749273/README.md)
+# OFF THE SHELF. — Issue 001
 
 Static website; no build tools or dependencies required.
 
