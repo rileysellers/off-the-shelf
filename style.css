@@ -39,3 +39,24 @@ html[data-large=true] .index-row{grid-template-columns:1fr;}
 html[data-large=true] .index-row>*{grid-column:auto!important;grid-row:auto!important;}
 @media(max-width:760px){.lead-side .tile .cover{height:120px}.top nav{flex-wrap:wrap}.speech{gap:6px}.masthead{white-space:normal;overflow-wrap:normal;}}
 @media print{.speech,#access{display:none!important}}
+
+
+
+/* Responsive editorial typography: size against the card, not the viewport. */
+.tile{container-type:inline-size;min-width:0;overflow:visible;min-height:0;}
+.tile h2,.lead .tile:first-child h2,.lead-side .tile h2,.tile.feature-tall h2{max-width:100%;min-width:0;overflow-wrap:anywhere;font-size:clamp(1.65rem,10cqi,4.2rem);line-height:.96;position:relative;}
+.lead>.tile:first-child h2{font-size:clamp(2rem,13cqi,7rem);}
+.tile .num{pointer-events:none;z-index:-1;}
+.tile .cover,.lead .tile:first-child .cover,.lead-side .tile .cover{position:relative;inset:auto;width:min(65%,220px);height:auto;aspect-ratio:2/3;max-width:100%;margin:16px auto 20px;}
+.lead>.tile:first-child .cover{width:min(65%,300px);}
+.lead,.lead-side,.grid,.article-hero{min-width:0;grid-auto-rows:auto;}
+.lead{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);}
+.article-hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);}
+.article-hero h1,.article-body h2,.masthead,dialog h2,.meta,.eyebrow{overflow-wrap:anywhere;}
+.article-hero h1{font-size:clamp(2.5rem,6vw,7rem);line-height:.95;}
+.cover img{object-fit:contain;}
+@media(max-width:760px){.lead,.article-hero{grid-template-columns:1fr}.lead-side,.grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){.grid,.lead-side{grid-template-columns:1fr}.tile h2{font-size:clamp(1.65rem,10cqi,3.5rem);}.masthead{white-space:normal;}}
+html[data-large=true] .lead,html[data-large=true] .lead-side,html[data-large=true] .grid,html[data-large=true] .article-hero{grid-template-columns:1fr;}
+
+#access{max-height:85dvh;max-width:calc(100% - 24px);overflow:auto;} #access button{min-height:40px;} #access .close{width:44px;height:44px;} #access label{overflow-wrap:anywhere;} #access input{min-width:18px;min-height:18px;}
